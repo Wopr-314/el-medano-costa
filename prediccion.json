@@ -1,26 +1,28 @@
 {
-  "generado_utc": "2026-12-25T17:52:58",
-  "instante_utc": "2026-12-25T17:00:00",
+  "generado_utc": "2026-12-25T23:06:05",
+  "instante_utc": "2026-12-25T23:00:00",
   "horas": 5,
   "modelo": "emulador_unet_continuo_5h_334m.pt",
   "condiciones": {
-    "viento_u": -3.4515,
-    "viento_v": -1.1787,
-    "corriente_u": -0.0016,
-    "corriente_v": -0.1295,
-    "corriente_u_std": 0.0654,
-    "corriente_v_std": 0.1042,
-    "ssh_media": -0.774
+    "viento_u": -2.622,
+    "viento_v": -4.6214,
+    "corriente_u": 0.1334,
+    "corriente_v": 0.0058,
+    "corriente_u_std": 0.0765,
+    "corriente_v_std": 0.0891,
+    "ssh_media": 0.4311
   },
   "viento_resumen": {
-    "velocidad_ms": 3.7,
-    "desde_grados": 69
+    "velocidad_ms": 5.4,
+    "desde_grados": 30
   },
-  "fuera_de_rango": [],
+  "fuera_de_rango": [
+    "viento_v"
+  ],
   "exposicion_playas": {
     "El Médano centro": 100,
-    "El Cabezo": 49,
-    "Leocadio Machado": 92,
+    "El Cabezo": 36,
+    "Leocadio Machado": 95,
     "La Tejita": 0
   },
   "menor_exposicion": "La Tejita",
